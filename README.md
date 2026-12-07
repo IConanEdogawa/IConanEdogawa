@@ -28,8 +28,6 @@
 <p align="center">
   <a href="https://github.com/IConanEdogawa/API-template-Csharp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IConanEdogawa&repo=API-template-Csharp&theme=tokyonight&hide_border=true" /></a>
   <a href="https://github.com/IConanEdogawa/BookShop-template-UI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IConanEdogawa&repo=BookShop-template-UI&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/IConanEdogawa/Fuse_Template_starter_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IConanEdogawa&repo=Fuse_Template_starter_1&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/IConanEdogawa/Template-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=IConanEdogawa&repo=Template-1&theme=tokyonight&hide_border=true" /></a>
 </p>
 
 > Currently working on a private .NET Catalog API (CQRS + MediatR, SQLite, JWT).
